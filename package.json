@@ -1,0 +1,16 @@
+{
+  "name": "telegram-job-alerts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Configurable job matching and Telegram notification pipeline built with Node.js.",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js --dry-run",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

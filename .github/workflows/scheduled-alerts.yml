@@ -1,0 +1,25 @@
+name: Job alert automation
+on:
+  workflow_dispatch:
+  # To enable scheduled runs later, uncomment the block below.
+  # schedule:
+  #   - cron: '0 11,16,21 * * *' # 08:00, 13:00 and 18:00 America/Sao_Paulo (UTC-3)
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Send alerts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOB_SOURCE_URL: ${{ vars.JOB_SOURCE_URL }}
+          JOB_KEYWORDS: node.js,javascript,backend,api,aws,python
+          MIN_SCORE: 2
+          MAX_RESULTS: 5
+        run: npm start

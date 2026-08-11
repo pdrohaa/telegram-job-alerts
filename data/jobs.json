@@ -1,0 +1,42 @@
+[
+  {
+    "id": "job-001",
+    "title": "Senior Backend Engineer - Node.js",
+    "company": "Acme Tech",
+    "location": "Remote - Brazil",
+    "url": "https://example.com/jobs/001",
+    "description": "Build Node.js APIs, integrations and AWS services."
+  },
+  {
+    "id": "job-002",
+    "title": "Software Engineer - Python",
+    "company": "Cloud Labs",
+    "location": "Remote",
+    "url": "https://example.com/jobs/002",
+    "description": "Python automation, REST APIs and cloud services."
+  },
+  {
+    "id": "job-003",
+    "title": "Frontend React Developer",
+    "company": "Pixel Co",
+    "location": "São Paulo",
+    "url": "https://example.com/jobs/003",
+    "description": "React, CSS and design systems."
+  },
+  {
+    "id": "job-004",
+    "title": "Backend Developer - APIs & Integrations",
+    "company": "Flow Systems",
+    "location": "Remote - LATAM",
+    "url": "https://example.com/jobs/004",
+    "description": "JavaScript, Node.js, REST API integrations and PostgreSQL."
+  },
+  {
+    "id": "job-005",
+    "title": "Cloud Software Engineer",
+    "company": "InfraOne",
+    "location": "Remote",
+    "url": "https://example.com/jobs/005",
+    "description": "AWS, backend services, observability and automation."
+  }
+]
